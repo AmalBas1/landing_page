@@ -1,7 +1,10 @@
+import './Header.css'
 const Header = () => {
   return (
     <header className="navbar">
-      <div className="logo">MonProduit</div>
+      <div className='logo'>
+      <img src="logo.png" alt="logo" />
+      </div>
       <nav>
         <ul className="nav-links">
           <li><a href="#hero">Accueil</a></li>
